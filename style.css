@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+}
+
+.tetris-app {
+  text-align: center;
+}
+
+canvas {
+  background: #000;
+  margin-bottom: 15px;
+}
+
+.info button {
+  margin: 5px;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.mobile-controls {
+  display: none;
+  margin-top: 10px;
+}
+
+.mobile-controls button {
+  margin: 5px;
+  padding: 15px 20px;
+  font-size: 22px;
+  background: #222;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.mobile-controls button:active {
+  background: #444;
+}
+
+@media (max-width: 768px) {
+  .mobile-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
